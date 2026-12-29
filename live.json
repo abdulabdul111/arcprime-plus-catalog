@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "category": "live",
+  "playlists": [
+    {
+      "id": "pl_main",
+      "label": "Public Channel Feed",
+      "url": "https://example.com/playlists/channels.m3u8"
+    }
+  ],
+  "items": [
+    {
+      "id": "live_001",
+      "title": "Sample Live Channel",
+      "group": "News",
+      "language": "English",
+      "badge": "LIVE",
+      "posterUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/posters/live_001.jpg",
+      "sources": [
+        {
+          "id": "live_src_1",
+          "kind": "hls",
+          "label": "Primary Feed",
+          "priority": 1,
+          "url": "https://example.com/live/channel_001.m3u8"
+        }
+      ]
+    }
+  ]
+}
