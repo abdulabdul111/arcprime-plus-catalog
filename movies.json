@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "category": "movies",
+  "items": [
+    {
+      "id": "mov_001",
+      "title": "Sample Feature Film",
+      "language": "Telugu",
+      "year": 2026,
+      "rating": "U/A",
+      "badge": "HD",
+      "posterUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/posters/mov_001.jpg",
+      "backdropUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/backdrops/mov_001.jpg",
+      "synopsis": "Replace with your movie summary.",
+      "sources": [
+        {
+          "id": "src_1",
+          "kind": "hls",
+          "label": "Primary Feed",
+          "priority": 1,
+          "url": "https://example.com/streams/mov_001/master.m3u8"
+        },
+        {
+          "id": "src_2",
+          "kind": "mp4",
+          "label": "Backup Feed",
+          "priority": 2,
+          "url": "https://example.com/streams/mov_001/fallback.mp4"
+        }
+      ]
+    }
+  ]
+}
