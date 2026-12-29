@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "category": "clips",
+  "items": [
+    {
+      "id": "clip_001",
+      "targetId": "mov_001",
+      "targetCategory": "movies",
+      "title": "Official Teaser Cut",
+      "durationSec": 45,
+      "thumbnailUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/posters/mov_001.jpg",
+      "sources": [
+        {
+          "id": "clip_src_1",
+          "kind": "mp4",
+          "label": "Primary Feed",
+          "priority": 1,
+          "url": "https://example.com/clips/mov_001_teaser.mp4"
+        }
+      ]
+    }
+  ]
+}
