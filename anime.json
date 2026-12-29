@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "category": "anime",
+  "items": [
+    {
+      "id": "ani_001",
+      "title": "Sample Anime Series",
+      "language": "Japanese",
+      "audioTracks": ["SUB", "DUB"],
+      "year": 2026,
+      "rating": "U/A 13+",
+      "badge": "NEW",
+      "posterUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/posters/ani_001.jpg",
+      "backdropUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/backdrops/ani_001.jpg",
+      "synopsis": "Replace with your anime synopsis.",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "episodes": [
+            {
+              "episodeNumber": 1,
+              "title": "Episode 1",
+              "durationSec": 1440,
+              "introStartSec": 60,
+              "introEndSec": 150,
+              "sources": [
+                {
+                  "id": "ani_001_s1e1_1",
+                  "kind": "hls",
+                  "label": "Primary Feed",
+                  "priority": 1,
+                  "url": "https://example.com/streams/ani_001/s1e1.m3u8"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
