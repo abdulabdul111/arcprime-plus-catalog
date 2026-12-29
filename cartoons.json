@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "category": "cartoons",
+  "items": [
+    {
+      "id": "car_001",
+      "title": "Sample Kids Show",
+      "language": "English",
+      "year": 2025,
+      "rating": "U",
+      "badge": "HD",
+      "posterUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/posters/car_001.jpg",
+      "backdropUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/backdrops/car_001.jpg",
+      "synopsis": "Replace with your cartoon description.",
+      "sources": [
+        {
+          "id": "car_src_1",
+          "kind": "mp4",
+          "label": "Primary Feed",
+          "priority": 1,
+          "url": "https://example.com/streams/car_001.mp4"
+        }
+      ]
+    }
+  ]
+}
