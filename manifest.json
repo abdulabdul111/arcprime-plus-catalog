@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "baseUrl": "https://abdulabdul111.github.io/arcprime-plus-catalog/",
+  "files": {
+    "movies": "movies.json",
+    "anime": "anime.json",
+    "cartoons": "cartoons.json",
+    "series": "series.json",
+    "live": "live.json",
+    "clips": "clips.json"
+  }
+}
